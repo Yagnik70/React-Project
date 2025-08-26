@@ -1,0 +1,480 @@
+[
+  {
+    "id": 1,
+    "title": "BAYBEE Drogo Gaming Chair",
+    "price": 12000,
+    "sellPrice": 12999,
+    "img": "/img/gaming-chair-1.jpg",
+    "category": "gaming",
+    "rating": 4.3,
+    "offer": "10% OFF",
+    "description": "Ergonomic gaming chair with cushioned support and sleek design. Drogo Emperor Pro Ergonomic Gaming Chair With Footrest, Adjustable Seat & 3D Arm Rest",
+    "images": [
+      "/img/gaming-chair-1.jpg",
+      "/img/gaming-chairsub1-img-4.jpg",
+      "/img/gaming-chairsub1-img-1.jpg",
+      "/img/gaming-chairsub1-img-2.jpg",
+      "/img/gaming-chairsub1-img-3.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Office Gaming chair",
+    "price": 12679,
+    "sellPrice": 12899,
+    "img": "/img/gaming-chair-2.jpg",
+    "category": "gaming",
+    "rating": 4.5,
+    "offer": "10% OFF",
+    "description": "High-back office gaming chair with premium leather finish. The breathable material that covers the back rest, enables proper airflow and a cool seating experience. The chair features a sturdy metal base, with five-star shaped legs and a three-year guarantee from the manufacturer. The chair includes a user manual for easy and fast assembling.",
+    "images": [
+      "/img/gaming-chair-2.jpg",
+      "/img/gaming-chairsub2-img-1.jpg",
+      "/img/gaming-chairsub2-img-2.webp",
+      "/img/gaming-chairsub2-img-3.webp",
+      "/img/gaming-chairsub2-img-4.webp"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "CYBEART Apex Series X11 Gray Gaming Chair",
+    "price": 34000,
+    "sellPrice": 44999,
+    "img": "/img/gaming-chair-3.webp",
+    "category": "gaming",
+    "rating": 4.8,
+    "offer": "10% OFF",
+    "description": "Premium gray gaming chair with adjustable headrest and recliner. Recommended uses for product: Office, Gaming, Work from home, Reading, Drafting, Relaxing, Sweet nap",
+    "images": [
+      "/img/gaming-chair-3.webp",
+      "/img/gaming-chairsub3-img-1.webp",
+      "/img/gaming-chairsub3-img-2.webp",
+      "/img/gaming-chairsub3-img-3.webp",
+      "/img/gaming-chairsub3-img-4.webp"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "LÖPARBANA Gaming Chair",
+    "price": 12990,
+    "sellPrice": 14999,
+    "img": "/img/gaming-chair-4.jpeg",
+    "category": "gaming",
+    "rating": 4.1,
+    "offer": "10% OFF",
+    "description": "LÖPARBANA gaming chair helps you play at the top of your game. Adjust the headrest and seat height to enjoy a comfortable support that allows you to focus when the match begins.",
+    "images": [
+      "/img/gaming-chair-4.jpeg",
+      "/img/gaming-chairsub4-img-1.avif",
+      "/img/gaming-chairsub4-img-2.avif",
+      "/img/gaming-chairsub4-img-3.avif",
+      "/img/gaming-chairsub4-img-4.avif"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "UNO Ergonomic Gaming Chair",
+    "price": 9909,
+    "sellPrice": 12000,
+    "img": "/img/gaming-chair-5.jpg",
+    "category": "gaming",
+    "rating": 4.0,
+    "offer": "10% OFF",
+    "description": "Budget-friendly ergonomic chair suitable for kids and beginners.This comprehensive specification will help you make an informed decision about the Uno Ergonomic Office Chair. If you have any further questions, feel free to contact us! ",
+    "images": [
+      "/img/gaming-chair-5.jpg",
+      "/img/gaming-chairsub5-img-1.webp",
+      "/img/gaming-chairsub5-img-2.webp",
+      "/img/gaming-chairsub5-img-3.webp",
+      "/img/gaming-chairsub5-img-4.webp"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Ergonomic Gaming Chair",
+    "price": 12998,
+    "sellPrice": 14000,
+    "img": "/img/gaming-chair-6.jpg",
+    "category": "gaming",
+    "rating": 4.4,
+    "offer": "10% OFF",
+    "description": "Ergonomic chair with breathable mesh and height adjustability. Gaming Back, Powder-coated Base, Black & Grey, Multi Lock",
+    "images": [
+      "/img/gaming-chair-6.jpg",
+      "/img/gaming-chairsub6-img-1.avif",
+      "/img/gaming-chairsub6-img-2.avif",
+      "/img/gaming-chairsub6-img-3.avif",
+      "/img/gaming-chairsub6-img-4.avif"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Noblechairs ICON Series Faux Leather Gaming Chair",
+    "price": 999,
+    "sellPrice": 2000,
+    "img": "/img/gaming-chair-7.webp",
+    "category": "gaming",
+    "rating": 4.6,
+    "offer": "10% OFF",
+    "description": "Noblechairs ICON Series Faux Leather Gaming Chair, It is due in no small part to the industrially automated precision manufacturing, with the end result being an unparalleled blend of flawless craftsmanship that helps to make the noblechairs seated experience a joy.",
+    "images": [
+      "/img/gaming-chair-7.webp",
+      "/img/gaming-chairsub7-img-1.webp",
+      "/img/gaming-chairsub7-img-2.webp"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "COUGAR FIDOM - Gaming Swivel Recliner Rocker Sofa",
+    "price": 16999,
+    "sellPrice": 17999,
+    "img": "/img/gaming-sofa-1.jpeg",
+    "category": "gaming-sofa",
+    "rating": 4.7,
+    "offer": "10% OFF",
+    "description": "Swivel recliner sofa for gaming with rocking comfort.COUGAR has introduced the FIDOM single-seater gaming sofa, designed with advanced ergonomic features to enhance the gaming experience. Manufactured by Ayuto Co., Ltd., headquartered in Bunkyo-ku, Tokyo, the FIDOM (model number: CGR-FDF-ORB) offers a 360-degree rotation and multiple reclining positions, allowing users to adjust the seating angle to 95°, 135°, or 160° based on their comfort needs",
+    "images": [
+      "/img/gaming-sofa-1.jpeg",
+      "/img/gaming-chairsub8-img-1.webp",
+      "/img/gaming-chairsub8-img-2.webp",
+      "/img/gaming-chairsub8-img-3.webp"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Homall Massage Gaming Recliner Chair",
+    "price": 26000,
+    "sellPrice": 29899,
+    "img": "/img/gaming-chair-8.jpg",
+    "category": "gaming",
+    "rating": 4.5,
+    "offer": "10% OFF",
+    "description": "Massage recliner chair with vibration modes for relaxation. Homall Direct ensures to have the best products at the lowest prices by dealing directly with the manufacturers to sell products straight to you. If you are looking for an attractive recliner to go in your living room, bedroom, gaming room or even your recreational area this is the one for you!",
+    "images": [
+      "/img/gaming-chair-8.jpg",
+      "/img/gaming-chairsub9-img-1.jpg",
+      "/img/gaming-chairsub9-img-2.jpg",
+      "/img/gaming-chairsub9-img-3.jpg",
+      "/img/gaming-chairsub9-img-4.jpg"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Folding Futon Sofa",
+    "price": 1000,
+    "sellPrice": 2899,
+    "img": "/img/gaming-sofa-2.jpg",
+    "category": "gaming-sofa",
+    "rating": 3.9,
+    "offer": "10% OFF",
+    "description": "Foldable futon sofa ideal for compact gaming setups. Polyester Fabric Surface & Sponge Filling: This mattress has a fabric surface and is filled with superior sponges so as to allow you to sit or lie on it with a more comfortable experience.",
+    "images": [
+      "/img/gaming-sofa-2.jpg",
+      "/img/gaming-chairsub10-img-1.jpg",
+      "/img/gaming-chairsub10-img-2.jpg",
+      "/img/gaming-chairsub10-img-3.jpg",
+      "/img/gaming-chairsub10-img-4.jpg"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Gaming Sofa Deluxe",
+    "price": 53000,
+    "sellPrice": 55899,
+    "img": "/img/gaming-sofa3.jpg",
+    "category": "gaming-sofa",
+    "rating": 4.8,
+    "offer": "10% OFF",
+    "description": "Deluxe gaming sofa with wide seating and comfort. Bauhutte calls it a sofa but that is like calling a jet pilot's seat a chair: if you wanted to be more accurate, the best way to describe the Gaming Sofa Deluxe would be the best chair for gamers or heavy computer users in the market. No matter if you are playing a game, coding, or watching YouTube, this chair will support you for endless hours in a row and do providing in the most comfort way imaginable – and in style!",
+    "images": [
+      "/img/gaming-sofa3.jpg",
+      "/img/gaming-chairsub11-img-1.jpg",
+      "/img/gaming-chairsub11-img-2.jpg",
+      "/img/gaming-chairsub11-img-3.jpg",
+      "/img/gaming-chairsub11-img-4.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Sofa Gaming Inclinable au Design",
+    "price": 70699,
+    "sellPrice": 72899,
+    "img": "/img/gaming-sofa-4.jpeg",
+    "category": "gaming-sofa",
+    "rating": 4.9,
+    "offer": "10% OFF",
+    "description": "Designer gaming sofa with inclinable back and premium fabric.",
+    "images": [
+      "/img/gaming-sofa-4.jpeg",
+      "/img/gaming-chairsub12-img-1.jpg",
+      "/img/gaming-chairsub12-img-2.jpg",
+      "/img/gaming-chairsub12-img-3.jpg",
+      "/img/gaming-chairsub12-img-4.jpg"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Single Seat Floor Sofa",
+    "price": 7000,
+    "sellPrice": 10899,
+    "img": "/img/gaming-sofa-5.webp",
+    "category": "gaming-sofa",
+    "rating": 4.2,
+    "offer": "10% OFF",
+    "description": "Single seat floor sofa, compact and cozy for gaming. 6 Levels of Adjustment The backrest of this floor chair has 6 adjustable positions to meet your different needs such as napping, reading, gaming, working, watching TV and meditating. It also includes a full flat position for better relaxation",
+    "images": [
+      "/img/gaming-sofa-5.webp",
+      "/img/gaming-chairsub13-img-1.jpg",
+      "/img/gaming-chairsub13-img-2.jpg",
+      "/img/gaming-chairsub13-img-3.jpg",
+      "/img/gaming-chairsub13-img-4.jpg"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Single Seat Floor Sofa",
+    "price": 9000,
+    "img": "/img/gaming-sofa-6.png",
+    "category": "gaming-sofa",
+    "rating": 4.1,
+    "offer": "9% OFF",
+    "description": "Comfortable floor sofa with soft cushions.",
+    "images": [
+      "/img/gaming-sofa-6.png",
+      "/img/gaming-sofa-6-side.jpg",
+      "/img/gaming-sofa-6-back.jpg"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Single Gaming Sofa",
+    "price": 10000,
+    "sellPrice": 12899,
+    "img": "/img/gaming-sofa-7.jpg",
+    "category": "gaming-sofa",
+    "rating": 4.3,
+    "offer": "10% OFF",
+    "description": "Gaming sofa with strong build and stylish design.",
+    "images": [
+      "/img/gaming-sofa-7.jpg",
+      "/img/gaming-chairsub15-img-1.jpg",
+      "/img/gaming-chairsub15-img-2.jpg",
+      "/img/gaming-chairsub15-img-3.jpg",
+      "/img/gaming-chairsub15-img-4.jpg"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Nordic Chair",
+    "price": 5750,
+    "sellPrice": 8899,
+    "img": "/img/Nordic-Chair-1.jpeg",
+    "category": "Nordic-chair",
+    "rating": 3.9,
+    "offer": "10% OFF",
+    "description": "Classic nordic chair with wooden finish. This Nordic design chair is designed to keep your kids alert. It comes with a cushioned seat and a slightly tilted back re-enforcing ribbing in for strength. Also features sturdy wooden legs for durability and protection on carpeted floors. Ideal for kids who are still growing, are fidgety and cannot sit still. Available in various colours to match the décor of your kid’s room. This chair is also good for adult seating.",
+    "images": [
+      "/img/Nordic-Chair-1.jpeg",
+      "/img/gaming-chairsub16-img-1.jpg",
+      "/img/gaming-chairsub16-img-2.jpg",
+      "/img/gaming-chairsub16-img-3.jpg",
+      "/img/gaming-chairsub16-img-4.jpg"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Fayette Nordic Dining Chair",
+    "price": 9920,
+    "sellPrice": 12920,
+    "img": " /img/gaming-chairsub17-img-1.webp",
+    "category": "Nordic-chair",
+    "rating": 4.0,
+    "offer": "10% OFF",
+    "description": "Add a touch of minimalist elegance to your dining space with the Fayette Nordic Dining Chair in Solid Wood. Inspired by the timeless simplicity of Scandinavian design, this chair pairs clean lines, functional form, and warm natural textures for a look that’s both modern and inviting",
+    "images": [
+      "/img/gaming-chairsub17-img-1.webp",
+      "/img/gaming-chairsub17-img-2.webp",
+      "/img/gaming-chairsub17-img-3.webp",
+      "/img/gaming-chairsub17-img-4.webp",
+      "/img/gaming-chairsub17-img-5.webp"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Court 3 Dining Chair",
+    "price": 9020,
+    "sellPrice": 12520,
+    "img": "/img/Nordic-Chair-3.jpg",
+    "category": "Nordic-chair",
+    "rating": 4.4,
+    "offer": "10% OFF",
+    "description": "Elegant dining chair with nordic craftsmanship. Our revolutionary Court collection has a solid beechwood frame polished to any finish of your desire. The choice of adding a fluting to these products makes them fully customisable. NETT PRICES NO FURTHER DISCOUNTS APPLIES",
+    "images": [
+      "/img/Nordic-Chair-3.jpg",
+      "/img/gaming-chairsub18-img-1.jpg",
+      "/img/gaming-chairsub18-img-2.jpg",
+      "/img/gaming-chairsub18-img-3.jpg",
+      "/img/gaming-chairsub18-img-4.jpg"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Craftsman Chair",
+    "price": 5990,
+    "sellPrice": 10520,
+    "img": "/img/Nordic-Chair-4.png",
+    "category": "Nordic-chair",
+    "rating": 4.1,
+    "offer": "10% OFF",
+    "description": "Craftsman chair with traditional design. The Craftsman chair is made from a solid ashwood frame and upholstered in top grain leathers. It features a unique back cushion support made from Straps and bronzed buckles. Choose from black stained ash frame with black leather or light walnut stained ash from with black or tan leather.",
+    "images": [
+      "/img/Nordic-Chair-4.png",
+      "/img/gaming-chairsub19-img-1.png",
+      "/img/gaming-chairsub19-img-2.png",
+      "/img/gaming-chairsub19-img-3.png",
+      "/img/gaming-chairsub19-img-4.png"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Craftsman Chair",
+    "price": 11980,
+    "sellPrice": 14000,
+    "img": "/img/Nordic-Chair-5.jpg",
+    "category": "Nordic-chair",
+    "rating": 4.0,
+    "offer": "10% OFF",
+    "description": "Sturdy chair with nordic wooden structure. Assembly required; tools and hardware included. The color you see may not exactly match the product color, and may depend, in part, upon the monitor you are using",
+    "images": [
+      "/img/Nordic-Chair-5.jpg",
+      "/img/gaming-chairsub20-img-1.jpg",
+      "/img/gaming-chairsub20-img-2.jpg",
+      "/img/gaming-chairsub20-img-3.jpg",
+      "/img/gaming-chairsub20-img-4.jpg"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Brinley Black Faux Leather Chair",
+    "price": 2000,
+    "sellPrice": 4000,
+    "img": "/img/Nordic-Chair-6.avif",
+    "category": "Nordic-chair",
+    "rating": 4.5,
+    "offer": "10% OFF",
+    "description": "Modern black faux leather chair for style and comfort.",
+    "images": [
+      "/img/Nordic-Chair-6.avif",
+      "/img/gaming-chairsub21-img-1.webp",
+      "/img/gaming-chairsub21-img-2.webp",
+      "/img/gaming-chairsub21-img-3.webp",
+      "/img/gaming-chairsub21-img-4.webp"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Solid Black Ergonomic Medium Back Executive Office Chair",
+    "price": 2000,
+    "sellPrice": 4000,
+    "img": "/img/office-chair-1.jpeg",
+    "category": "office",
+    "rating": 4.1,
+    "offer": "10% OFF",
+    "description": "Ergonomic office chair with medium back support Sit back and relax as you complete your office tasks! This chair features a pneuatic seat height adjustment, ergonomically curved back support, and a locking tilt with tension control that will provide all the necessities for a home or office desk chair and can comfortably fit users up to 220-lb. ",
+    "images": [
+      "/img/office-chair-1.jpeg",
+      "/img/gaming-chairsub22-img-1.jpeg",
+      "/img/gaming-chairsub22-img-2.jpeg",
+      "/img/gaming-chairsub22-img-3.jpeg",
+      "/img/gaming-chairsub22-img-4.jpeg"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "LTZ High-Back Office Chair",
+    "price": 1000,
+    "sellPrice": 2500,
+    "img": "/img/office-chair-2.jpg",
+    "category": "office",
+    "rating": 4.2,
+    "offer": "10% OFF",
+    "description": "High-back office chair with smooth swivel mechanism.",
+    "images": [
+      "/img/office-chair-2.jpg",
+      "/img/gaming-chairsub23-img-1.webp",
+      "/img/gaming-chairsub23-img-2.webp",
+      "/img/gaming-chairsub23-img-3.webp",
+      "/img/gaming-chairsub23-img-4.webp"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Nicer Furniture High-back PU Leather Executive Chair",
+    "price": 6000,
+    "sellPrice": 8700,
+    "img": "/img/office-chair-3.webp",
+    "category": "office",
+    "rating": 4.5,
+    "offer": "10% OFF",
+    "description": "Executive chair with PU leather and strong base. This chair is both stylish and comfortable. It can be used both in a work setting and for a home office. Upholstered with soft PU leather and ergonomically designed for lumbar support with pneumatic height adjustment capabilities this executive chair will last the user a long time.",
+    "images": [
+      "/img/office-chair-3.webp",
+      "/img/gaming-chairsub24-img-1.jpg",
+      "/img/gaming-chairsub24-img-2.jpg",
+      "/img/gaming-chairsub24-img-3.jpg",
+      "/img/gaming-chairsub24-img-4.jpg"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Emilia Modern Upholstered Adjustable Office Chair",
+    "price": 12969,
+    "sellPrice": 18700,
+    "img": "/img/office-chair-4.jpg",
+    "category": "office",
+    "rating": 4.7,
+    "offer": "10% OFF",
+    "description": "Adjustable upholstered office chair with modern design. The armchair is great for any modern decor. The base of this chair is made of aluminum and is adjustable. The thick cushions help provide continued and long-lasting comfort you will feel enjoyable when sitting on it.",
+    "images": [
+      "/img/office-chair-4.jpg",
+      "/img/gaming-chairsub25-img-1.webp",
+      "/img/gaming-chairsub25-img-2.webp",
+      "/img/gaming-chairsub25-img-3.webp"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "804 MB Mesh Chair",
+    "price": 5900,
+    "sellPrice": 9550,
+    "img": "/img/office-chair-5.avif",
+    "category": "office",
+    "rating": 4.3,
+    "offer": "10% OFF",
+    "description": "Breathable mesh office chair with lumbar support. OFFICE CHAIRS, WORK FROM HOME TABLE & CHAIR , SCHOOL FURNITURE ETC",
+    "images": [
+      "/img/office-chair-5.avif",
+      "/img/gaming-chairsub26-img-1.webp",
+      "/img/gaming-chairsub26-img-2.webp",
+      "/img/gaming-chairsub26-img-3.jpeg"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "GRÖNFJÄLL Chair",
+    "price": 21990,
+     "sellPrice": 25950,
+    "img": "/img/office-chair-6.jpeg",
+    "category": "office",
+    "rating": 4.4,
+    "offer": "10% OFF",
+    "description": "Comfortable office chair with premium cushion and wheels. A safety function locks the castors when no one is sitting in the chair and keeps it securely in place when you stand up.",
+    "images": [
+      "/img/office-chair-6.jpeg",
+      "/img/gaming-chairsub27-img-1.avif",
+         "/img/gaming-chairsub27-img-2.avif",
+            "/img/gaming-chairsub27-img-3.avif",
+               "/img/gaming-chairsub27-img-4.avif"
+    ]
+  }
+]

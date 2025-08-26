@@ -46,7 +46,7 @@ function Footer() {
           </div>
         </div>
         <div className="py-10 flex flex-wrap justify-around  items-center ">
-          {/* Brand + About */}
+         
           <div className="xl:w-1/4 ">
             <div className="text-2xl font-semibold text-[#3B5D50]">Furni.</div>
             <div className="leading-7 py-4 text-gray-600">
@@ -56,8 +56,7 @@ function Footer() {
               habitant
             </div>
 
-            {/* Social Icons */}
-            <div className="flex gap-3 mt-4 ">
+              <div className="flex gap-3 mt-4 ">
               <div className="h-12 w-12 bg-gray-100 hover:bg-[#3B5D50] hover:text-white text-[#3B5D50] rounded-full flex justify-center items-center transition">
                 <FaFacebookF />
               </div>

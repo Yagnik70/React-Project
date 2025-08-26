@@ -30,7 +30,7 @@ function Shop() {
   return (
     <div className="px-4 lg:px-10 py-10">
       <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-        {/* Sidebar Filter */}
+       
         <aside className="md:col-span-1 bg-gray-100 p-6 rounded-xl h-fit shadow-md md:sticky md:top-20">
           <h2 className="text-lg font-semibold mb-4">Filter by Category</h2>
           <div className="flex flex-col gap-3">
@@ -58,7 +58,7 @@ function Shop() {
           </div>
         </aside>
 
-        {/* Products Grid */}
+       
         <section className="md:col-span-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredProducts.map((item) => (
             <div
@@ -77,7 +77,7 @@ function Shop() {
               <div className="mt-4 font-semibold">{item.title}</div>
               <div className="text-gray-700 mb-2">{item.price}</div>
 
-              {/* AddToCartButton */}
+           
               <div className="opacity-0 group-hover:opacity-100 mt-2">
                 <AddToCartButton
                   product={item}

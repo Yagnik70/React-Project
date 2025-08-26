@@ -31,7 +31,7 @@ function ProductDetails() {
 
   return (
     <div className="max-w-7xl mx-auto py-10 px-4 xl:px-10 lg:flex gap-10">
-      {/* Images Section */}
+      
       <div className="lg:w-1/2">
         <div className="w-full h-[420px] flex items-center justify-center rounded-2xl mb-6">
           <img
@@ -57,7 +57,7 @@ function ProductDetails() {
         </div>
       </div>
 
-      {/* Details Section */}
+    
       <div className="lg:w-1/2 mt-8 lg:mt-0">
         <h1 className="text-4xl font-bold mb-4 text-gray-900">{product.title}</h1>
 
@@ -78,7 +78,6 @@ function ProductDetails() {
 
         <p className="text-gray-700 mb-6 leading-relaxed">{product.description}</p>
 
-        {/* Features */}
         <div className="border rounded-2xl m-2 border-gray-300 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div className="flex flex-col justify-center items-center gap-3 rounded-xl p-4">
             <div className="h-16 w-16 bg-gray-100 rounded-full flex justify-center items-center">
@@ -110,7 +109,6 @@ function ProductDetails() {
           </div>
         </div>
 
-        {/* Buttons */}
         <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 mt-10">
           <Link
             to="/shop"
@@ -119,7 +117,8 @@ function ProductDetails() {
             Back to Shop
           </Link>
 
-          {/* Login-protected Add to Cart Button */}
+        
+        
           <AddToCartButton product={product} />
         </div>
       </div>

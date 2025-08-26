@@ -34,7 +34,7 @@ function Blog() {
 
   return (
     <>
-      {/* Recent Blog Section */}
+     
       <section className="px-4 xl:px-10 py-10 bg-[#EFF2F1]">
         <div className="max-w-6xl mx-auto">
           <div className="flex justify-between items-center mb-8">
@@ -77,9 +77,9 @@ function Blog() {
         </div>
       </section>
 
-      {/* Featured Blog Posts Section */}
+ 
       <section className="px-4 xl:px-10 py-10 space-y-16 max-w-7xl mx-auto">
-        {/* Gaming Chair */}
+     
         <div className="flex flex-col lg:flex-row items-center gap-8">
           <img
             src="/img/blog-gamin-img-2.jpg"
@@ -106,8 +106,6 @@ function Blog() {
             </Link>
           </div>
         </div>
-
-        {/* Gaming Sofa */}
         <div className="flex flex-col lg:flex-row-reverse items-center gap-8">
           <img
             src="/img/blog-gamin-sofa-3.webp"
@@ -135,7 +133,6 @@ function Blog() {
           </div>
         </div>
 
-        {/* Office Chair */}
         <div className="flex flex-col lg:flex-row items-center gap-8">
           <img
             src="/img/blog-office-chair-2.jpg"

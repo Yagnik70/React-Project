@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 const LoginPage = () => {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
-  const [error, setError] = useState(""); // error state
+  const [error, setError] = useState(""); 
   const { login } = useAuth();
   const navigate = useNavigate();
 
@@ -17,9 +17,9 @@ const LoginPage = () => {
       return;
     }
 
-    setError(""); // clear error if valid
-    login({ username }); // set user in context
-    navigate("/"); // redirect to home
+    setError(""); 
+    login({ username }); 
+    navigate("/"); 
   };
 
   return (
@@ -30,7 +30,6 @@ const LoginPage = () => {
       >
         <h2 className="text-2xl font-semibold mb-4">Login</h2>
 
-        {/* Error Message */}
         {error && <p className="text-red-600 mb-4">{error}</p>}
 
         <input

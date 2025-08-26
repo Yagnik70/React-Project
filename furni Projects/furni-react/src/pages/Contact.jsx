@@ -61,7 +61,7 @@ export default function ContactForm() {
   return (
     <>
       <div className="flex flex-col md:flex-row flex-wrap justify-center items-center gap-10 md:gap-20 py-10">
-        {/* Address */}
+        
         <div className="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-4">
           <div className="h-12 w-12 bg-[#3B5D50] flex justify-center items-center text-white rounded-md">
             <FaMapMarkerAlt />
@@ -72,7 +72,7 @@ export default function ContactForm() {
           </div>
         </div>
 
-        {/* Email */}
+       
         <div className="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-4">
           <div className="h-12 w-12 bg-[#3B5D50] flex justify-center items-center text-white rounded-md">
             <IoIosMail />
@@ -80,7 +80,6 @@ export default function ContactForm() {
           <div className="text-center sm:text-left">info@yourdomain.com</div>
         </div>
 
-        {/* Phone */}
         <div className="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-4">
           <div className="h-12 w-12 bg-[#3B5D50] flex justify-center items-center text-white rounded-md">
             <IoCall />

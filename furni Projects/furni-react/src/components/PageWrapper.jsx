@@ -4,7 +4,7 @@ const PageWrapper = ({ children }) => {
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
-    const timer = setTimeout(() => setLoaded(true), 300); // small delay
+    const timer = setTimeout(() => setLoaded(true), 300); 
     return () => clearTimeout(timer);
   }, []);
 

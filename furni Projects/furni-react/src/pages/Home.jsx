@@ -252,9 +252,8 @@ const Home = () => {
             </Link>
           </div>
 
-          {/* Blog Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
-            {/* Blog Card 1 */}
+         
             <div>
               <img
                 src="public/img/post-1.jpg"
